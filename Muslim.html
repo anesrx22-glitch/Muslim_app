@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b382d">
+<title>حصن المسلم</title>
+<style>
+:root{--bg:#f4f7f2;--green:#0b382d;--green2:#145744;--gold:#c9a75b;--card:#fff;--muted:#718078;--line:#e5ece5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#18352c;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+header{background:linear-gradient(135deg,#092c24,#17634b);color:white;padding:24px 18px 30px;border-radius:0 0 28px 28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-size:21px;font-weight:bold}.sub{color:#d6e8dc;font-size:13px}
+main{max-width:850px;margin:auto;padding:18px}.welcome{margin:18px 0}.welcome h2{margin:0;color:var(--green);font-size:21px}.welcome p{margin:4px 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 12px;text-align:center;cursor:pointer;box-shadow:0 4px 14px #173b2a0a;transition:.15s}
+.tile:active{transform:scale(.98)}.tile .ico{font-size:30px;display:block}.tile b{display:block;color:var(--green);font-size:15px}.tile small{color:var(--muted);font-size:11px}
+.panel{display:none}.panel.active{display:block}.home.active{display:block}
+.back{border:0;background:#e3eee6;color:var(--green);padding:9px 14px;border-radius:12px;font-weight:bold;cursor:pointer;margin-bottom:12px}
+h2.section-title{font-size:21px;color:var(--green);margin:8px 0 4px}.hint{color:var(--muted);font-size:13px;margin:0 0 14px}
+.dhikr{background:white;border:1px solid var(--line);border-radius:17px;padding:20px 17px;margin:12px 0;box-shadow:0 3px 12px #173b2a08}
+.reader-card{min-height:220px;display:flex;flex-direction:column;justify-content:center}
+.reader-card .text{font-size:21px;text-align:center;line-height:2.25}
+.reader-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0}
+.reader-nav button{border:0;border-radius:12px;padding:12px 17px;background:var(--green);color:#fff;font-weight:bold;cursor:pointer}
+.reader-nav button:disabled{opacity:.35;cursor:not-allowed}
+.reader-progress{text-align:center;color:var(--muted);font-size:13px;margin:8px 0}
+.dhikr .text{font-size:18px;line-height:2.1;color:#203c31}.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.count{background:#edf5ee;color:#145744;padding:4px 10px;border-radius:20px;font-weight:bold}
+.actions{display:flex;gap:7px}.mini{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 10px;color:#245342;cursor:pointer}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:13px;font-size:15px;margin:8px 0 14px;background:white}
+.note{background:#fff8e8;border:1px solid #f0dfb7;border-radius:13px;padding:12px;font-size:13px;color:#705a2c;margin:12px 0}
+.tasbeeh{text-align:center;background:#fff;border-radius:22px;padding:22px;border:1px solid var(--line)}
+.counter{width:210px;height:210px;border-radius:50%;border:9px solid #d5e8d9;background:linear-gradient(145deg,#145744,#092f26);color:white;font-size:46px;font-weight:bold;margin:15px auto;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 9px 22px #0b382d30}
+.counter:active{transform:scale(.97)}.tasbeeh button{cursor:pointer;border:0;border-radius:12px;padding:10px 15px;background:#e8f1e9;color:var(--green);font-weight:bold;margin:4px}
+.primary{background:var(--green)!important;color:white!important}.dua{font-size:17px}
+.progress{height:9px;background:#e6eee7;border-radius:10px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:#27815d;width:0}
+footer{text-align:center;color:#849189;font-size:12px;padding:24px 10px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding:24px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div><div class="brand" style="font-family:'Traditional Arabic','Amiri','Times New Roman',serif;font-size:37px;font-weight:900;letter-spacing:1.5px;line-height:1.5;text-shadow:0 2px 3px #0008,0 0 12px #f4e6c388">۞ ❀ حِصْنُ الْمُسْلِم ❀ ۞</div><div class="sub" style="font-size:15px;color:#f4e6c3">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div></div><div style="font-size:27px">☪</div></div>
+ <div style="margin-top:18px;color:#f4e6c3;font-size:14px">﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</div>
+</header>
+<main>
+<section id="home" class="panel home active">
+ <div class="welcome"><h2>السلام عليكم ورحمة الله وبركاته</h2><p>اختر القسم الذي تريد، واجعل لسانك رطباً بذكر الله.</p></div>
+ <div class="grid">
+  <div class="tile" onclick="openSection('morning')"><span class="ico">🌅</span><b>أذكار الصباح</b><small>أذكار بداية اليوم</small></div>
+  <div class="tile" onclick="openSection('evening')"><span class="ico">🌇</span><b>أذكار المساء</b><small>أذكار آخر النهار</small></div>
+  <div class="tile" onclick="openSection('sleep')"><span class="ico">🌙</span><b>أذكار النوم</b><small>قبل النوم وعند الاستيقاظ</small></div>
+  <div class="tile" onclick="openSection('prayer')"><span class="ico">🕌</span><b>أذكار الصلاة</b><small>بعد الصلاة وأذكارها</small></div>
+  <div class="tile" onclick="openSection('food')"><span class="ico">🍽️</span><b>أذكار الطعام</b><small>قبل الطعام وبعده</small></div>
+  <div class="tile" onclick="openSection('daily')"><span class="ico">🤲</span><b>أدعية يومية</b><small>أدعية من القرآن والسنة</small></div>
+  <div class="tile" onclick="openSection('tasbeeh')"><span class="ico">📿</span><b>السبحة الإلكترونية</b><small>عداد تسبيح بسيط</small></div>
+  <div class="tile" onclick="openSection('quran')"><span class="ico">📖</span><b>ورد القرآن</b><small>متابعة قراءتك اليومية</small></div>
+  <div class="tile" onclick="openSection('favorites')"><span class="ico">⭐</span><b>المفضلة</b><small>الأذكار التي حفظتها</small></div>
+  <div class="tile" onclick="openSection('about')"><span class="ico">ℹ️</span><b>عن التطبيق</b><small>طريقة الاستخدام والتنبيه</small></div>
+ </div>
+</section>
+
+<section id="morning" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🌅 أذكار الصباح</h2><p class="hint">تُقال في الصباح، ويمكنك حفظ ما تحب في المفضلة.</p><div id="morningList"></div></section>
+<section id="evening" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🌇 أذكار المساء</h2><p class="hint">تُقال في المساء.</p><div id="eveningList"></div></section>
+<section id="sleep" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🌙 أذكار النوم والاستيقاظ</h2><p class="hint">أذكار وأدعية قبل النوم وعند الاستيقاظ.</p><div id="sleepList"></div></section>
+<section id="prayer" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🕌 أذكار الصلاة</h2><p class="hint">أذكار بعد الصلاة وأدعية مأثورة.</p><div id="prayerList"></div></section>
+<section id="food" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🍽️ أذكار الطعام والشراب</h2><p class="hint">آداب وأذكار عند الطعام والشراب.</p><div id="foodList"></div></section>
+<section id="daily" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">🤲 أدعية يومية</h2><p class="hint">أدعية قرآنية ونبوية مختارة.</p><div id="dailyList"></div></section>
+<section id="tasbeeh" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">📿 السبحة الإلكترونية</h2><div class="tasbeeh"><div id="tasText" style="font-weight:bold;color:#145744">أستغفر الله</div><div class="counter" onclick="tapCount()" id="counter">0</div><div>الهدف: <b id="target">33</b> مرة</div><button onclick="resetCount()">إعادة العداد</button><button onclick="nextDhikr()">تغيير الذكر</button></div></section>
+<section id="quran" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">📖 ورد القرآن</h2><div class="dhikr"><b>متابعة الورد اليومي</b><p>اكتب عدد الصفحات التي قرأتها اليوم، وسيساعدك التطبيق على متابعة إنجازك على هذا الجهاز.</p><input class="search" id="pages" type="number" min="0" max="604" placeholder="عدد الصفحات اليوم"><button class="mini primary" onclick="savePages()">حفظ الورد</button><p id="pagesStatus"></p><div class="progress"><span id="qprogress"></span></div><small>المصحف 604 صفحات تقريباً في طبعة مصحف المدينة.</small></div><div class="note">يمكنك اختيار مقدار يسير ثابت كل يوم، مع التدبر وعدم الاستعجال.</div></section>
+<section id="favorites" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">⭐ أذكاري المفضلة</h2><p class="hint">الأذكار التي تضيفها ستبقى محفوظة على جهازك.</p><div id="favoritesList"></div></section>
+<section id="about" class="panel"><button class="back" onclick="goHome()">← العودة للرئيسية</button><h2 class="section-title">ℹ️ عن التطبيق</h2><div class="dhikr"><p>هذا إصدار تجريبي مجاني من «حصن المسلم»، هدفه تيسير الوصول إلى الأذكار والأدعية ومتابعة الورد. تُعرض الأذكار واحداً بعد الآخر، ويُحسب عدد مرات التكرار بزرّ مخصص أسفل الذكر.</p><p style="text-align:center;font-weight:bold;color:#145744">إعداد وتطوير التطبيق: Anes Khelaf</p><p>المحتوى مختار من القرآن الكريم والأذكار المشهورة الثابتة، ومع ذلك ينبغي مراجعة النصوص والتخريج مع مصدر علمي موثوق قبل نشر التطبيق للعموم.</p><p>لا يحتاج التطبيق إلى إنشاء حساب أو اتصال بالإنترنت بعد فتح الملف.</p><p>المفضلة والعداد وورد القرآن تُحفظ محلياً على الجهاز باستخدام التخزين المحلي للمتصفح.</p></div></section>
+</main>
+<footer>اللهم اجعل هذا العمل خالصاً لوجهك الكريم • نسخة تجريبية</footer>
+<script>
+const data={
+morning:[
+["أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير. رب أسألك خير ما في هذا اليوم وخير ما بعده، وأعوذ بك من شر ما في هذا اليوم وشر ما بعده. رب أعوذ بك من الكسل وسوء الكبر، رب أعوذ بك من عذاب في النار وعذاب في القبر.","مرة واحدة","صحيح مسلم"],
+["اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت، وإليك النشور.","مرة واحدة","أبو داود والترمذي"],
+["اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت، أعوذ بك من شر ما صنعت، أبوء لك بنعمتك علي، وأبوء بذنبي، فاغفر لي؛ فإنه لا يغفر الذنوب إلا أنت.","مرة واحدة","صحيح البخاري – سيد الاستغفار"],
+["رضيت بالله رباً، وبالإسلام ديناً، وبمحمد ﷺ نبياً.","ثلاث مرات","أبو داود والترمذي"],
+["اللهم إني أصبحت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك.","أربع مرات","أبو داود"],
+["بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.","ثلاث مرات","أبو داود والترمذي"],
+["سبحان الله وبحمده.","مئة مرة","صحيح مسلم"],
+["لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.","عشر مرات","ورد في أحاديث صحيحة"],
+["أعوذ بكلمات الله التامات من شر ما خلق.","ثلاث مرات","صحيح مسلم"],
+["اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت. اللهم إني أعوذ بك من الكفر والفقر، وأعوذ بك من عذاب القبر، لا إله إلا أنت.","ثلاث مرات","أبو داود"],
+["يا حي يا قيوم برحمتك أستغيث، أصلح لي شأني كله، ولا تكلني إلى نفسي طرفة عين.","مرة واحدة","النسائي في السنن الكبرى"],
+["اللهم إني أسألك العفو والعافية في الدنيا والآخرة.","مرة واحدة","أبو داود وابن ماجه"],
+["اللهم فاطر السماوات والأرض، عالم الغيب والشهادة، رب كل شيء ومليكه، أشهد أن لا إله إلا أنت، أعوذ بك من شر نفسي وشر الشيطان وشركه.","مرة واحدة","أبو داود والترمذي"],
+["اللهم إني أسألك خير هذا اليوم: فتحه ونصره ونوره وبركته وهداه، وأعوذ بك من شر ما فيه وشر ما بعده.","مرة واحدة","أبو داود – يُراجع اللفظ"],
+["اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.","مرة واحدة","أبو داود"],
+["أصبحنا على فطرة الإسلام، وعلى كلمة الإخلاص، وعلى دين نبينا محمد ﷺ، وعلى ملة أبينا إبراهيم حنيفاً مسلماً وما كان من المشركين.","مرة واحدة","مسند أحمد – يُراجع التخريج واللفظ"],
+["اللهم إني أعوذ بك من زوال نعمتك، وتحول عافيتك، وفجاءة نقمتك، وجميع سخطك.","مرة واحدة","صحيح مسلم"]
+],
+evening:[
+["أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير. رب أسألك خير ما في هذه الليلة وخير ما بعدها، وأعوذ بك من شر ما في هذه الليلة وشر ما بعدها.","مرة واحدة","صحيح مسلم"],
+["اللهم بك أمسينا، وبك أصبحنا، وبك نحيا، وبك نموت، وإليك المصير.","مرة واحدة","أبو داود والترمذي"],
+["رضيت بالله رباً، وبالإسلام ديناً، وبمحمد ﷺ نبياً.","ثلاث مرات","أبو داود والترمذي"],
+["بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.","ثلاث مرات","أبو داود والترمذي"],
+["أعوذ بكلمات الله التامات من شر ما خلق.","ثلاث مرات","صحيح مسلم"],
+["سبحان الله وبحمده.","مئة مرة","صحيح مسلم"],
+["اللهم إني أمسيت أشهدك، وأشهد حملة عرشك، وملائكتك، وجميع خلقك، أنك أنت الله لا إله إلا أنت وحدك لا شريك لك، وأن محمداً عبدك ورسولك.","أربع مرات","أبو داود"],
+["اللهم إني أسألك العفو والعافية في الدنيا والآخرة.","مرة واحدة","أبو داود وابن ماجه"],
+["يا حي يا قيوم برحمتك أستغيث، أصلح لي شأني كله، ولا تكلني إلى نفسي طرفة عين.","مرة واحدة","النسائي في السنن الكبرى"],
+["اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت.","ثلاث مرات","أبو داود"],
+["أعوذ بكلمات الله التامات من شر ما خلق.","ثلاث مرات","صحيح مسلم"],
+["اللهم إني أسألك العفو والعافية في الدنيا والآخرة.","مرة واحدة","أبو داود وابن ماجه"],
+["اللهم إني أعوذ بك من الكسل والهرم والمأثم والمغرم.","مرة واحدة","صحيح البخاري"]
+],
+sleep:[
+["باسمك اللهم أموت وأحيا.","عند النوم","صحيح البخاري"],
+["اللهم قني عذابك يوم تبعث عبادك.","ثلاث مرات عند النوم","أبو داود والترمذي"],
+["باسمك ربي وضعت جنبي، وبك أرفعه، فإن أمسكت نفسي فارحمها، وإن أرسلتها فاحفظها بما تحفظ به عبادك الصالحين.","عند النوم","صحيح البخاري ومسلم"],
+["اللهم أسلمت نفسي إليك، وفوضت أمري إليك، ووجهت وجهي إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجى منك إلا إليك، آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت.","عند النوم","صحيح البخاري ومسلم"],
+["يجمع كفيه، ثم ينفث فيهما، فيقرأ: قل هو الله أحد، وقل أعوذ برب الفلق، وقل أعوذ برب الناس، ثم يمسح بهما ما استطاع من جسده.","ثلاث مرات","صحيح البخاري"],
+["آية الكرسي: ﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ...﴾","مرة واحدة","سورة البقرة: 255"],
+["آخر آيتين من سورة البقرة: ﴿آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ...﴾","مرة واحدة","سورة البقرة: 285-286"],
+["الحمد لله الذي أحيانا بعدما أماتنا وإليه النشور.","عند الاستيقاظ","صحيح البخاري"],
+["لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير، سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله.","عند الاستيقاظ من الليل","صحيح البخاري"],
+["الحمد لله الذي عافاني في جسدي، ورد علي روحي، وأذن لي بذكره.","عند الاستيقاظ","الترمذي – يُراجع التخريج"],
+["سبحان الله وبحمده، سبحان الله العظيم.","ذكر عام","صحيح البخاري ومسلم"]
+],
+prayer:[
+["أستغفر الله.","ثلاث مرات بعد السلام","صحيح مسلم"],
+["اللهم أنت السلام ومنك السلام، تباركت يا ذا الجلال والإكرام.","مرة واحدة بعد السلام","صحيح مسلم"],
+["سبحان الله.","33 مرة","صحيح مسلم"],
+["الحمد لله.","33 مرة","صحيح مسلم"],
+["الله أكبر.","33 مرة، وتُتم المئة بالتهليل","صحيح مسلم"],
+["لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.","مرة واحدة لإتمام المئة","صحيح مسلم"],
+["اللهم أعني على ذكرك وشكرك وحسن عبادتك.","بعد الصلاة","أبو داود والنسائي"],
+["قراءة آية الكرسي بعد كل صلاة مكتوبة.","مرة واحدة","ورد في حديث حسنه عدد من أهل العلم"],
+["قراءة سورة الإخلاص والمعوذتين بعد الصلاة.","مرة، وثلاثاً بعد الفجر والمغرب","أبو داود والترمذي"],
+["اللهم إني أعوذ بك من الكفر والفقر، وعذاب القبر.","بعد الصلاة أو في الدعاء","وردت ألفاظه في السنن"],
+["لا حول ولا قوة إلا بالله.","ذكر عظيم من كنوز الجنة","صحيح البخاري ومسلم"],
+["سبحان الله العظيم وبحمده.","ذكر عام","صحيح مسلم"]
+],
+food:[
+["بسم الله.","قبل الطعام","صحيح البخاري ومسلم"],
+["بسم الله أوله وآخره.","إذا نسي التسمية في أوله","أبو داود والترمذي"],
+["الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة.","بعد الطعام","أبو داود والترمذي"],
+["الحمد لله حمداً كثيراً طيباً مباركاً فيه، غير مكفي ولا مودع ولا مستغنى عنه ربنا.","بعد الطعام","صحيح البخاري"],
+["الحمد لله الذي سقانا عذباً فراتاً برحمته، ولم يجعله ملحاً أجاجاً بذنوبنا.","دعاء مشهور؛ يُراجع ثبوته قبل اعتماده كسنة","تنبيه: ليس في درجة الأذكار الصحيحة المشهورة"],
+["الحمد لله الذي أطعم وسقى وسوغه وجعل له مخرجاً.","بعد الطعام","أبو داود"],
+["إذا عطس أحدكم فليقل: الحمد لله، وليقل له أخوه أو صاحبه: يرحمك الله.","عند العطاس","صحيح البخاري"],
+["إذا شرب أحدكم فلا يتنفس في الإناء.","من آداب الشرب","صحيح البخاري ومسلم"]
+],
+daily:[
+["رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.","دعاء","سورة البقرة: 201"],
+["رَبِّ زِدْنِي عِلْمًا.","دعاء","سورة طه: 114"],
+["رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ.","دعاء","سورة آل عمران: 8"],
+["لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ.","دعاء","سورة الأنبياء: 87"],
+["رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي.","دعاء","سورة طه: 25-26"],
+["رَبَّنَا اغْفِرْ لَنَا وَلِوَالِدِينَا وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ.","دعاء","سورة إبراهيم: 41"],
+["اللهم إني أسألك الهدى والتقى والعفاف والغنى.","دعاء","صحيح مسلم"],
+["اللهم إني أعوذ بك من الهم والحزن، والعجز والكسل، والجبن والبخل، وضلع الدين وغلبة الرجال.","دعاء","صحيح البخاري"],
+["اللهم اغفر لي وارحمني واهدني وعافني وارزقني.","دعاء","صحيح مسلم"],
+["رب اغفر لي وتب علي إنك أنت التواب الرحيم.","دعاء","أبو داود والترمذي"]
+]};
+const labels={morning:'أذكار الصباح',evening:'أذكار المساء',sleep:'أذكار النوم والاستيقاظ',prayer:'أذكار الصلاة',food:'أذكار الطعام',daily:'أدعية يومية'};
+function openSection(id){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');if(data[id])renderList(id);if(id==='favorites')renderFavorites();window.scrollTo(0,0)}
+function goHome(){openSection('home')}
+const readerIndex={},repeatProgress={};
+function repeatTarget(label){
+ const x=String(label||'');
+ if(x.includes('مئة')) return 100;
+ if(x.includes('33')) return 33;
+ if(x.includes('عشر')) return 10;
+ if(x.includes('أربع')) return 4;
+ if(x.includes('ثلاث')) return 3;
+ if(x.includes('مرتين')||x.includes('مرتان')) return 2;
+ const n=x.match(/\d+/); if(n) return Math.max(1,Number(n[0]));
+ return 1;
+}
+function renderList(id){
+ if(readerIndex[id]===undefined) readerIndex[id]=0;
+ if(repeatProgress[id]===undefined) repeatProgress[id]=0;
+ showReaderCard(id);
+}
+function showReaderCard(id){
+ const el=document.getElementById(id+'List');el.innerHTML='';
+ const i=readerIndex[id]||0;const d=data[id][i];
+ const target=repeatTarget(d[1]);let done=repeatProgress[id]||0;
+ const card=document.createElement('article');card.className='dhikr reader-card';
+ const t=document.createElement('div');t.className='text';t.textContent=d[0];
+ const meta=document.createElement('div');meta.className='meta';
+ const info=document.createElement('span');info.className='count';info.textContent='المطلوب: '+target+' '+(target===1?'مرة':'مرات');
+ const source=document.createElement('span');source.textContent=d[2];meta.append(info,source);
+ const tap=document.createElement('button');
+ tap.className='counter';tap.style.width='104px';tap.style.height='104px';tap.style.fontSize='25px';tap.style.margin='18px auto 8px';
+ tap.setAttribute('aria-label','اضغط لحساب مرات الذكر');
+ tap.textContent=done+'/'+target;
+ tap.onclick=()=>{
+   done++;
+   if(done>=target){
+     if(i>=data[id].length-1){readerIndex[id]=0;}else{readerIndex[id]=i+1;}
+     repeatProgress[id]=0;
+     showReaderCard(id);
+   }else{
+     repeatProgress[id]=done;
+     tap.textContent=done+'/'+target;
+     status.textContent='أحسنت! بقي '+(target-done)+' مرات.';
+   }
+ };
+ const status=document.createElement('div');status.className='reader-progress';
+ status.textContent=target===1?'اضغط على الدائرة بعد قراءة الذكر للانتقال إلى الذكر التالي.':'اضغط على الرقم بعد كل مرة تقرأ فيها الذكر.';
+ const actions=document.createElement('div');actions.className='actions';actions.style.justifyContent='center';actions.style.marginTop='12px';
+ const fav=document.createElement('button');fav.className='mini';fav.textContent=getFav().some(x=>x.key===id+':'+i)?'★ محفوظ':'☆ إضافة للمفضلة';fav.onclick=()=>toggleFav(id,i,fav);
+ const copy=document.createElement('button');copy.className='mini';copy.textContent='نسخ الذكر';copy.onclick=()=>{navigator.clipboard?.writeText(d[0]);copy.textContent='تم النسخ';setTimeout(()=>copy.textContent='نسخ الذكر',1200)};
+ actions.append(fav,copy);
+ const progress=document.createElement('div');progress.className='reader-progress';progress.textContent='الذكر '+(i+1)+' من '+data[id].length;
+ card.append(t,meta,tap,status,actions);el.append(card,progress);
+}
+function getFav(){try{return JSON.parse(localStorage.getItem('rukh_fav')||'[]')}catch(e){return []}}
+function toggleFav(id,i,btn){let f=getFav(),key=id+':'+i;if(f.some(x=>x.key===key)){f=f.filter(x=>x.key!==key);btn.textContent='☆ إضافة للمفضلة'}else{f.push({key,text:data[id][i][0],label:labels[id]});btn.textContent='★ محفوظ'}localStorage.setItem('rukh_fav',JSON.stringify(f))}
+function renderFavorites(){const el=document.getElementById('favoritesList');el.innerHTML='';const f=getFav();if(!f.length){el.innerHTML='<div class="note">لم تضف أذكاراً إلى المفضلة بعد. اضغط «إضافة للمفضلة» أسفل أي ذكر.</div>';return}f.forEach((x,i)=>{const c=document.createElement('div');c.className='dhikr';const t=document.createElement('div');t.className='text';t.textContent=x.text;const m=document.createElement('div');m.className='meta';m.textContent=x.label;const b=document.createElement('button');b.className='mini';b.textContent='إزالة';b.onclick=()=>{let a=getFav();a.splice(i,1);localStorage.setItem('rukh_fav',JSON.stringify(a));renderFavorites()};c.append(t,m,b);el.append(c)})}
+let n=Number(localStorage.getItem('rukh_count')||0),di=0;const dh=['أستغفر الله','سبحان الله','الحمد لله','الله أكبر'];function updateCounter(){document.getElementById('counter').textContent=n;document.getElementById('tasText').textContent=dh[di];localStorage.setItem('rukh_count',n)}function tapCount(){n++;if(n>=33){n=0;di=(di+1)%dh.length}updateCounter()}function resetCount(){n=0;updateCounter()}function nextDhikr(){di=(di+1)%dh.length;n=0;updateCounter()}updateCounter();
+function savePages(){let v=Math.max(0,Math.min(604,Number(document.getElementById('pages').value)||0));localStorage.setItem('rukh_pages',v);document.getElementById('pagesStatus').textContent='حُفظ ورد اليوم: '+v+' صفحة.';document.getElementById('qprogress').style.width=(v/604*100)+'%'}(function(){let v=Number(localStorage.getItem('rukh_pages')||0);document.getElementById('pages').value=v;document.getElementById('qprogress').style.width=(v/604*100)+'%';if(v)document.getElementById('pagesStatus').textContent='آخر عدد محفوظ: '+v+' صفحة.'})();
+</script>
+</body></html>
